@@ -6320,3 +6320,13 @@ resources:
   url:
   - https://zenodo.org/records/24104725
   - https://doi.org/10.5281/zenodo.24104725
+- authors:
+  - JulianeRoeder
+  - Johannes Signer
+  description: ''
+  name: SeasonalSchool2026
+  publication_date: '2026-06-25'
+  submission_date: '2026-11-30T23:54:58.949679'
+  type: software
+  url:
+  - https://github.com/NFDI4Biodiversity/SeasonalSchool2026
