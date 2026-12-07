@@ -174,8 +174,8 @@ def zenodo_to_yml(zenodo_data):
         if 'license' in metadata.keys():
             entry['license'] = metadata['license']['id']
 
-    if 'stats' in zenodo_data.keys():
-        entry['num_downloads'] = zenodo_data['stats']['downloads']
+   # if 'stats' in zenodo_data.keys():
+   #     entry['num_downloads'] = zenodo_data['stats']['downloads']
 
     return entry
 
