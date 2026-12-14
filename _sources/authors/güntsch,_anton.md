@@ -1,4 +1,4 @@
-# Güntsch, anton (15)
+# Güntsch, anton (16)
 ## Assessment of NFDI4Biodiversity involvement in cross-cutting activities and recommendations for additional focus areas
 
 Sauerland, Kristin, Fichtmueller, David, Güntsch, Anton
@@ -202,6 +202,25 @@ This presentation was given on behalf of the first reporting symposium of the fi
 [https://zenodo.org/records/10978758](https://zenodo.org/records/10978758)
 
 [https://doi.org/10.5281/zenodo.10978758](https://doi.org/10.5281/zenodo.10978758)
+
+
+---
+
+## NFDI4Biodiversity – Phase 1 (2020–2025): Outcomes and Achievements of the Work Programme
+
+Glöckner, Frank Oliver, Bonn, Aletta, Brand, Ortrun, Brinkrolf, Karina, Diepenbroek, Michael, Ebert, Barbara, Engel, Judith, Engel, Thore, Felden, Janine, Feser, Manuel, Fischer, Sarah O., Frenzel, Mark, Friedrichs-Manthey, Martin, Frohne, Katharina, Gemeinholzer, Birgit, Goesmann, Alexander, Güntsch, Anton, Karam, Naouel, Kneib, Thomas, König-Ries, Birgitta, Kostadinov, Ivaylo, Meemken, Marie-Theres, Meister, Maria, Möller, Lars, Müller, Wolfgang, Overmann, Jörg, Paschke, Adrian, Röder, Juliane, Scholz, Uwe, Seeger, Bernhard, Seifert, Stefan, Stoye, Jens, Triebel, Dagmar, Weibulat, Tanja Melanie, Wieder, Philipp, Wimmers, Klaus, Yahyapour, Ramin, Zurowietz, Martin
+
+Published 2026-11-25
+
+Licensed cc-by-4.0
+
+
+
+This report documents the outcomes and achievements of the work programme of NFDI4Biodiversity &ndash; a consortium within Germany&rsquo;s National Research Data Infrastructure (Nationale Forschungsdateninfrastruktur, NFDI) &ndash; during its first funding phase (10/2020&ndash;09/2025). It delivers a comprehensive review of the strategic results and infrastructure developments across the consortium&rsquo;s five Task Areas and their respective Measures. Supplemented by an exhaustive directory of participating partner institutions and contributors, as well as a complete register of 345 project outputs categorized by item type, this document serves as a foundational baseline and a permanent public record of the network&rsquo;s achievements in establishing a FAIR-aligned national data ecosystem for biological, ecological, and environmental science.
+
+[https://zenodo.org/records/23956202](https://zenodo.org/records/23956202)
+
+[https://doi.org/10.5281/zenodo.23956202](https://doi.org/10.5281/zenodo.23956202)
 
 
 ---

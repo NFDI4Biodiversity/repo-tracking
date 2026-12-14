@@ -1,4 +1,4 @@
-# Recently added (10)
+# Recently added (8)
 ## 'Tis the Season for Legal Reason - Resource Sharing and Data Rights NFDI4Biodiversity Seasonal School 2026
 
 Singson, Lea Sophie
@@ -101,44 +101,21 @@ The NFDI4Biodiversity &amp; iDiv Seasonal School on Data Management in Biodivers
 
 ---
 
-## OpenRefine I: Cleaning Messy Data with Ease
+## NFDI4Biodiversity – Phase 1 (2020–2025): Outcomes and Achievements of the Work Programme
 
-Fichtmueller, David
+Glöckner, Frank Oliver, Bonn, Aletta, Brand, Ortrun, Brinkrolf, Karina, Diepenbroek, Michael, Ebert, Barbara, Engel, Judith, Engel, Thore, Felden, Janine, Feser, Manuel, Fischer, Sarah O., Frenzel, Mark, Friedrichs-Manthey, Martin, Frohne, Katharina, Gemeinholzer, Birgit, Goesmann, Alexander, Güntsch, Anton, Karam, Naouel, Kneib, Thomas, König-Ries, Birgitta, Kostadinov, Ivaylo, Meemken, Marie-Theres, Meister, Maria, Möller, Lars, Müller, Wolfgang, Overmann, Jörg, Paschke, Adrian, Röder, Juliane, Scholz, Uwe, Seeger, Bernhard, Seifert, Stefan, Stoye, Jens, Triebel, Dagmar, Weibulat, Tanja Melanie, Wieder, Philipp, Wimmers, Klaus, Yahyapour, Ramin, Zurowietz, Martin
 
-Published 2025-11-25
+Published 2026-11-30
 
 Licensed cc-by-4.0
 
 
 
-The presentation for an online training course on OpenRefine, given as part of the WiNoDa Winter School 2025.&nbsp;
-This is course focuses on the core features of OpenRefine. Features that use data enhancement from external sources are covered by the following course OpenRefine II: Enriching Data (https://doi.org/10.5281/zenodo.18348535), presented by Frederik Berger.
+This report documents the outcomes and achievements of the work programme of NFDI4Biodiversity &ndash; a consortium within Germany&rsquo;s National Research Data Infrastructure (Nationale Forschungsdateninfrastruktur, NFDI) &ndash; during its first funding phase (10/2020&ndash;09/2025). It delivers a comprehensive review of the strategic results and infrastructure developments across the consortium&rsquo;s five Task Areas and their respective Measures. Supplemented by an exhaustive directory of participating partner institutions and contributors, as well as a complete register of 345 project outputs categorized by item type, this document serves as a foundational baseline and a permanent public record of the network&rsquo;s achievements in establishing a FAIR-aligned national data ecosystem for biological, ecological, and environmental science.
 
-[https://zenodo.org/records/18712731](https://zenodo.org/records/18712731)
+[https://zenodo.org/records/24678883](https://zenodo.org/records/24678883)
 
-[https://doi.org/10.5281/zenodo.18712731](https://doi.org/10.5281/zenodo.18712731)
-
-
----
-
-## R scripts for harmonizing Odonata occurrence data from German federal states
-
-Engel, Thore, Bosch, Maya
-
-Published 2026-08-26
-
-Licensed mit-license
-
-
-
-This repository contains R scripts that harmonize and merge Odonata (dragonfly and damselfly) occurrence data from the German federal states. The records were compiled for the DRAGON project, which analyses distribution trends of European Odonata. Because the German source data are particularly heterogeneous — regional databases differing in schema, spatial resolution, date conventions and taxonomic naming — they were cleaned and harmonized separately before being integrated into the DRAGON database alongside other European countries. A subset was also made available for the German national Red List of Odonata.
-The occurrence data themselves are not included in this archive. Data sharing beyond the DRAGON project was not permitted by the contributing data providers, and the compiled dataset is held under restricted access. What is published here is the harmonization code, released so that comparable data mobilization efforts can build on this work rather than start from scratch.
-The scripts/data_cleaning folder holds one script per federal state, each mapping that dataset onto a common target schema and documenting its particularities in inline comments; data for Berlin were obtained from GBIF rather than a regional database. merging.R combines the cleaned datasets into a single harmonized table and maps their spatial coverage, and Rote Liste export.R produces the subset used for the national Red List.
-The data were compiled from regional databases with the help of the Gesellschaft deutschsprachiger Odonatologen e.V. (GdO) and the German National Research Data Infrastructure for Biodiversity (NFDI4Biodiversity); the full list of contributing providers is given in the README. This work was supported by the Deutsche Forschungsgemeinschaft (DFG) under grant agreement 442032008 (NFDI4Biodiversity), part of the National Research Data Infrastructure (NFDI) programme in Germany.
-
-[https://zenodo.org/records/22108644](https://zenodo.org/records/22108644)
-
-[https://doi.org/10.5281/zenodo.22108644](https://doi.org/10.5281/zenodo.22108644)
+[https://doi.org/10.5281/zenodo.24678883](https://doi.org/10.5281/zenodo.24678883)
 
 
 ---
@@ -178,26 +155,6 @@ For those not wanting to use jupyter notebooks the html files provide the same c
 [https://zenodo.org/records/23189795](https://zenodo.org/records/23189795)
 
 [https://doi.org/10.5281/zenodo.23189795](https://doi.org/10.5281/zenodo.23189795)
-
-
----
-
-## Workshop-Übung: Artvorkommensdaten strukturieren und beschreiben
-
-Engel, Judith, Ernst, Marcus, Pauli, Matthias, Penzlin, Anke, Rach, Birgit, Weibulat, Tanja Melanie
-
-Published 2026-05-15
-
-Licensed cc-by-4.0
-
-
-
-Artvorkommensdaten sind georeferenzierte Angaben dar&uuml;ber, wo und wann eine bestimmte Art (z. B. eine Pflanze, ein Tier oder ein Pilz) beobachtet oder gesammelt wurde. Diese Workshop-&Uuml;bung dient dazu, auf einige h&auml;ufige Probleme und Herausforderungen bei der Aufnahme und der Auswertung von Artvorkommensdaten aus Feldstudien aufmerksam zu machen. Sie erlaubt es den Teilnehmenden in die Rolle von Datenkurator:innen zu schl&uuml;pfen und ist als niederschwelliges Beispiel gedacht, deckt dabei aber nat&uuml;rlich nicht alle m&ouml;glichen Fehlerarten ab.
-Der (Meta)datenstandard, der der &Uuml;bung zugrunde liegt, ist DarwinCore (https://dwc.tdwg.org/). DarwinCore wird prim&auml;r zur Beschreibung von Arten (species) und ihrem Vorkommen in der Natur genutzt und ist der haupts&auml;chlich verwendete Standard in GBIF (Global Biodiversity Information Facility, https://www.gbif.org/).
-
-[https://zenodo.org/records/20202055](https://zenodo.org/records/20202055)
-
-[https://doi.org/10.5281/zenodo.20202055](https://doi.org/10.5281/zenodo.20202055)
 
 
 ---

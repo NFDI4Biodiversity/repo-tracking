@@ -1,4 +1,4 @@
-# Doi.org (180)
+# Doi.org (181)
 ## 'Tis the Season for Legal Reason - Resource Sharing and Data Rights NFDI4Biodiversity Seasonal School 2025
 
 Singson, Lea Sophie
@@ -1977,19 +1977,18 @@ Contact: forschungsdaten@uni-kassel.de&nbsp;
 
 Röder, Juliane
 
-Published 2026-11-10
+Published 2026-11-25
 
 Licensed cc-by-4.0
 
 
 
-This lecture gives a brief introduction to basic concepts of research data management. The first part discusses motivations and solutions for improved research data management specific for ecological and biodiversity data, and introduces the large support networks provided by NFDI, NFDI4Biodversity, and federal research data infrastructures. The second part gives an overview of simple, hands-on improvements of research data management along the data life cycle. The final part shows where to find training resources and the helpdesk, and showcases a selction of NFDI4Biodiversity tools and services.
-This lecture was part of the NFDI4Biodiversity and iDiv Seasonal School 2026. It was a session of 90 minutes with interactive elements.&nbsp;
-The NFDI4Biodiversity &amp; iDiv Seasonal School on Data Management in Biodiversity and Environmental Science 2026 was organized by Marburg University, the German Federation for Biological Data (GFBio), the German Centre for Integrative Biodiversity Research (iDiv), and supported by 14 lecturers from 13 NFDI4Biodiversity partner institutions. This course offered cutting-edge skills and knowledge essential for handling scientific data throughout its life cycle. The intensive five-day program combined interactive lectures with hands-on sessions to introduce participants to fundamental and advanced tools in research data management (RDM), tailored to enhance their future careers.
+This talk gives a brief introduction to basic concepts of research data management. The first part discusses motivations and solutions for improved research data management specific for ecological and biodiversity data, and introduces the large support networks provided by NFDI, NFDI4Biodversity, and federal research data infrastructures. The second part gives an overview of simple, hands-on improvements of research data management along the data life cycle. The third part shows where to find training resources and the helpdesk, and showcases a selection of NFDI4Biodiversity tools and services. The final part is a short introduction to metadata standards, with a focus on Darwin Core for occurence data, and an overview of resources for other data types.
+This 60 min talk was prepared for a research project in the starting phase, and delivered together with a 45 min introduction to data publication with PANGAEA - the data publisher for earth and environmental science.
 
-[https://zenodo.org/records/24115822](https://zenodo.org/records/24115822)
+[https://zenodo.org/records/24536416](https://zenodo.org/records/24536416)
 
-[https://doi.org/10.5281/zenodo.24115822](https://doi.org/10.5281/zenodo.24115822)
+[https://doi.org/10.5281/zenodo.24536416](https://doi.org/10.5281/zenodo.24536416)
 
 
 ---
@@ -2725,6 +2724,25 @@ This presentation outlines the results of the work carried out by the Bioschemas
 [https://zenodo.org/records/20528163](https://zenodo.org/records/20528163)
 
 [https://doi.org/10.5281/zenodo.20528163](https://doi.org/10.5281/zenodo.20528163)
+
+
+---
+
+## NFDI4Biodiversity – Phase 1 (2020–2025): Outcomes and Achievements of the Work Programme
+
+Glöckner, Frank Oliver, Bonn, Aletta, Brand, Ortrun, Brinkrolf, Karina, Diepenbroek, Michael, Ebert, Barbara, Engel, Judith, Engel, Thore, Felden, Janine, Feser, Manuel, Fischer, Sarah O., Frenzel, Mark, Friedrichs-Manthey, Martin, Frohne, Katharina, Gemeinholzer, Birgit, Goesmann, Alexander, Güntsch, Anton, Karam, Naouel, Kneib, Thomas, König-Ries, Birgitta, Kostadinov, Ivaylo, Meemken, Marie-Theres, Meister, Maria, Möller, Lars, Müller, Wolfgang, Overmann, Jörg, Paschke, Adrian, Röder, Juliane, Scholz, Uwe, Seeger, Bernhard, Seifert, Stefan, Stoye, Jens, Triebel, Dagmar, Weibulat, Tanja Melanie, Wieder, Philipp, Wimmers, Klaus, Yahyapour, Ramin, Zurowietz, Martin
+
+Published 2026-11-25
+
+Licensed cc-by-4.0
+
+
+
+This report documents the outcomes and achievements of the work programme of NFDI4Biodiversity &ndash; a consortium within Germany&rsquo;s National Research Data Infrastructure (Nationale Forschungsdateninfrastruktur, NFDI) &ndash; during its first funding phase (10/2020&ndash;09/2025). It delivers a comprehensive review of the strategic results and infrastructure developments across the consortium&rsquo;s five Task Areas and their respective Measures. Supplemented by an exhaustive directory of participating partner institutions and contributors, as well as a complete register of 345 project outputs categorized by item type, this document serves as a foundational baseline and a permanent public record of the network&rsquo;s achievements in establishing a FAIR-aligned national data ecosystem for biological, ecological, and environmental science.
+
+[https://zenodo.org/records/23956202](https://zenodo.org/records/23956202)
+
+[https://doi.org/10.5281/zenodo.23956202](https://doi.org/10.5281/zenodo.23956202)
 
 
 ---
