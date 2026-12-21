@@ -6489,3 +6489,13 @@ resources:
   url:
   - https://zenodo.org/records/24091526
   - https://doi.org/10.5281/zenodo.24091526
+- authors:
+  - lecanoramuralis
+  - Johannes Signer
+  description: ''
+  name: SeasonalSchool2026
+  publication_date: '2026-06-25'
+  submission_date: '2026-12-21T20:03:21.077844'
+  type: software
+  url:
+  - https://github.com/NFDI4Biodiversity/SeasonalSchool2026
