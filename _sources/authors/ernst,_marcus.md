@@ -1,4 +1,4 @@
-# Ernst, marcus (6)
+# Ernst, marcus (7)
 ## Bioschemas for Biodiversity
 
 Möller, Lars, Ernst, Marcus, Fichtmueller, David, Schindler, Uwe, Pfaff, Claas-Thido, Seifert, Stefan, Fürstenau, Cornelia, Reimer, Lorenz Christian, Witte, Julius F., Ebeling, Christian
@@ -105,6 +105,26 @@ A poster describing the work done in the Task Area 2: National and international
 [https://zenodo.org/records/18712651](https://zenodo.org/records/18712651)
 
 [https://doi.org/10.5281/zenodo.18712651](https://doi.org/10.5281/zenodo.18712651)
+
+
+---
+
+## Unlocking Biodiversity Data with Metadata & Standards (Workshop Presentation & Exercise Material)
+
+Ernst, Marcus
+
+Published 2026-12-14
+
+Licensed cc-by-4.0
+
+
+
+Good metadata help other researchers and even our future selves understand our reseach data correctly. A table may contain measurements, but without context we may not know what the column really mean, for example regarding the used units. A dataset without sufficient explanation can feel like a text written in an unknown language. We may see filenames, columns and values, but we cannot be certain what they mean, or under which conditions they may be reused. The solution is to provide metadata: structured information that describes the dataset&rsquo;s content, context and provenance. Shared standards then ensure that this information is expressed consistently, so that both people and computer systems can interpret it.
+This workshop focuses on metadata, their nature in the context of biodiversity research, and metadata standards commonly used in this field. In the first part, an attempt is made to define the concept of "metadata" more precisely, to explain different levels of metadata, and to describe two types of biodiversity data in greater detail: occurrence data and taxonomic lists. Based on specific examples, the similarities and differences in their representation across two biodiversity metadata standards are illustrated. In the second part, the workshop concludes with an exercise on standardizing of metadata relating to recorded observations, in which the metadata must be curated as well as correctly assigned to the relevant metadata fields.&nbsp;
+
+[https://zenodo.org/records/24091526](https://zenodo.org/records/24091526)
+
+[https://doi.org/10.5281/zenodo.24091526](https://doi.org/10.5281/zenodo.24091526)
 
 
 ---
